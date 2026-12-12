@@ -1,0 +1,26 @@
+{
+  "id": "/en/games/chunk-crush/",
+  "name": "Chunk Crush",
+  "short_name": "Chunk Crush",
+  "description": "An English chunk puzzle",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3d8b8",
+  "theme_color": "#f3d8b8",
+  "icons": [
+    {
+      "src": "/images/games/chunk-crush/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/games/chunk-crush/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
